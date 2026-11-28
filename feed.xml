@@ -3,7 +3,7 @@
     <title>A place for stuff</title>
     <link href="https://gazzar.github.io/gh-pages/feed.xml" rel="self" />
     <link href="https://gazzar.github.io/gh-pages" />
-    <updated>2025-11-01T22:13:41+11:00</updated>
+    <updated>2025-11-01T22:51:10+11:00</updated>
     <author>
         <name>Gary Ruben</name>
     </author>
@@ -20,7 +20,7 @@
             <category term="modwave"/>
 
         <updated>2025-10-30T19:59:41+11:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                     Last time I posted (a while ago) was on the topic of the waveshaper in the modwave. Since then, I had a realisation, followed by some discoveries, culminating in an epiphany. The waveshaper is just mapping input levels to output levels, so instead of inputting&hellip;
                 ]]>
@@ -80,7 +80,7 @@
             <category term="modwave"/>
 
         <updated>2024-01-06T17:36:54+11:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                     This page has been superseded by the post "On effects in Korg synths." The Korg modwave has an extensive Pre FX section with compression, saturation/distortion (via the Amp models), decimation (for additional/finer control than the Oscillator Mod Vintage and Steps settings), ring mod [the Note&hellip;
                 ]]>
@@ -144,7 +144,7 @@
         <id>https://gazzar.github.io/gh-pages/envelopes-using-the-modwave-motion-sequencer.html</id>
 
         <updated>2024-01-01T16:34:01+11:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                     This page is a work-in-progress; I'll try to revisit this and add some useful content to it. In which I describe how to&nbsp;implement complex envelopes such as DADSR (sort of) and DW-8000-style ADBSSR envelopes using the motion sequencer in the modwave. The principles extend to&hellip;
                 ]]>
@@ -205,7 +205,7 @@
             <category term="modwave"/>
 
         <updated>2022-12-30T11:49:53+11:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                     A4 "posters" with different visualisations of the Korg modwave's (v1.1.3) factory wavetables. Download links (left-to-right): The code used to generate these plots is here.
                 ]]>
@@ -308,7 +308,7 @@
             <category term="minilogue"/>
 
         <updated>2022-12-22T09:11:14+11:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                     This is a guide for minilogue xd owners to finding free (as in beer) patches/programs (hereafter called patches), i.e. patches others have made and kindly shared for free. Some patches I made are on&nbsp;presetpatch.com, which&nbsp;is a site for sharing free patches. Note that some of&hellip;
                 ]]>
@@ -366,7 +366,7 @@
             <category term="modwave"/>
 
         <updated>2022-02-15T22:09:23+11:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                     The Korg modwave supports float32-per-sample, 2048 sample-per-wave, 1-64 wave-per-wavetables. The modwave Editor Librarian software can load .wav files in this format, or also 16-bit-per-sample, 512 sample-per-wave .wav files, which are converted on import. It can reportedly also import some other wavetable formats and will convert&hellip;
                 ]]>
@@ -403,7 +403,7 @@ wavetable_mw.wav: reduced by factor 4 to 64 waves
             <category term="modwave"/>
 
         <updated>2022-02-13T21:06:17+11:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                     Links fb Korg Modwave Community. Qui Robinez has some nice youtube tutorials. Oscillator Sink has some nice youtube tutorials. Korg has some patches of the week on youtube. Ian Dixon has tutorial videos and lots of patches/performances inspired by classic synths. Free software Vital (free&hellip;
                 ]]>
@@ -433,6 +433,7 @@ wavetable_mw.wav: reduced by factor 4 to 64 waves
 <h2>Wavetables</h2>
 <ul>
 <li><span class="d2edcug0 hpfvmrgz qv66sw1b c1et5uql lr9zc1uh a8c37x1j fe6kdd0r mau55g9w c8b282yb keod5gw0 nxhoafnm aigsh9s9 d3f4x2em iv3no6db jq4qci2q a3bd9o3v b1v8xokw oo9gr5id hzawbc8m" dir="auto"><a href="https://www.kimurataro.com/" target="_blank" rel="noopener noreferrer">Kimura Taro</a> has a couple of nice free packs in his Wavetable section.</span></li>
+<li><a href="https://www.wavetables.lol/" target="_blank" rel="noopener noreferrer">Keith Crosley</a> has a self-described (but without hyperbolae) "<span class="kY2IgmnCmOGjharHErah">Insanely Massive Collection" of wavetables, with a free taster pack<span style="color: #02192b;"><strong>.</strong></span></span></li>
 </ul>
             ]]>
         </content>
@@ -447,7 +448,7 @@ wavetable_mw.wav: reduced by factor 4 to 64 waves
             <category term="music"/>
 
         <updated>2022-02-13T00:09:20+11:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                     The mini kaoss pad 2S makes a great, simple 48 kHz 16 bit stereo sampler that can record 10 s samples or record continuously for 2 hours. Turn it on. Press fnc until you get to the Sample recorder. It shows [standby] in the lower-centre&hellip;
                 ]]>
@@ -476,7 +477,7 @@ wavetable_mw.wav: reduced by factor 4 to 64 waves
             <category term="modwave"/>
 
         <updated>2022-02-12T23:18:27+11:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                     How I sampled the drumkits in my microSTATION This post is more of a log of the steps I followed than an explanatory description of the steps to sample the Korg microSTATION drumkits. The Korg modwave ships with three factory drumkits brought over from the&hellip;
                 ]]>
