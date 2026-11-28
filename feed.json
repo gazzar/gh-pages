@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://gazzar.github.io/gh-pages/fairlight-instruments-archive.html",
+            "url": "https://gazzar.github.io/gh-pages/fairlight-instruments-archive.html",
+            "title": "Fairlight Instruments Archive",
+            "summary": "The Fairlight Computer Musical Instrument is significant in the history of synthesizers and Australian innovation. In 1986 I was in the second year of my Engineering degree and was inspired by some of the truly pioneering developments in my own country. It was an era&hellip;",
+            "content_html": "<p>The Fairlight Computer Musical Instrument is significant in the history of synthesizers and Australian innovation.</p>\n<p>In 1986 I was in the second year of my Engineering degree and was inspired by some of the truly pioneering developments in my own country. It was an era where the terms geek and nerd were synonymous, and I was one. I was already broadening my musical tastes beyond 80s pop of the time, and an electronic music lover. Given that, I sent a request to Fairlight Instruments (possibly by snail-mail, or possibly even email) and was delighted to receive an envelope of marketing material shortly thereafter.</p>\n<p>Recently, I visited <a href=\"https://mess.foundation/\" target=\"_blank\" rel=\"noopener noreferrer\">Melbourne Electronic Sound Studio</a> who have a working Fairlight CMI and was reminded of my old trove, and decided it was time to scan those for posterity. After some encouraging chat conversations with a couple of members of the Fairlight Facebook group (thank you if you're one of them), here it is:</p>\n<p><span style=\"font-size: inherit;\"><a href=\"https://github.com/gazzar/Fairlight_Instruments_Feb1986_Mailer_Archive\" target=\"_blank\" rel=\"noopener noreferrer\">Fairlight_Instruments_Feb1986_Mailer_Archive</a></span></p>",
+            "author": {
+                "name": "Gary Ruben"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-28T17:00:00+11:00",
+            "date_modified": "2026-11-28T17:05:19+11:00"
+        },
+        {
             "id": "https://gazzar.github.io/gh-pages/on-effects-in-korg-synths.html",
             "url": "https://gazzar.github.io/gh-pages/on-effects-in-korg-synths.html",
             "title": "On effects in Korg synths",
