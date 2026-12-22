@@ -3,7 +3,7 @@
     <title>A place for stuff</title>
     <link href="https://gazzar.github.io/gh-pages/feed.xml" rel="self" />
     <link href="https://gazzar.github.io/gh-pages" />
-    <updated>2026-12-22T22:47:51+11:00</updated>
+    <updated>2026-12-22T22:59:48+11:00</updated>
     <author>
         <name>Gary Ruben</name>
     </author>
@@ -38,7 +38,7 @@
 <p>I mainly shared the soundfont here for historical interest, as the Bells' striking mechanism was upgraded and they were re-recorded in higher quality with velocity layers some years later.</p>
 <h1>Updating to Decent Sampler</h1>
 <p>The aforementioned improved samples are available on the City of Melbourne's <a href="https://www.melbourne.vic.gov.au/composing-bells" target="_blank" rel="noopener noreferrer">Composing for the bells</a> site as Ableton, Kontakt, and Reason instruments. Since I have none of these, I decided to create a <a href="https://www.decentsamples.com/product/decent-sampler-plugin/" target="_blank" rel="noopener noreferrer">Decent Sampler</a> preset instrument instead, as that's free and cross platform.</p>
-<figure class="post__image"><img loading="lazy"  src="https://gazzar.github.io/gh-pages/media/posts/16/DecentSamplerFedBells.jpg" alt="Federation Bells in Decent Sampler" width="1002" height="587" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-xs.jpg 640w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-sm.jpg 768w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-md.jpg 1024w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-lg.jpg 1366w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-xl.jpg 1600w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-2xl.jpg 1920w"></figure>
+<figure class="post__image post__image--center"><img loading="lazy"  src="https://gazzar.github.io/gh-pages/media/posts/16/DecentSamplerFedBells-2.jpg" alt="" width="1216" height="707" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-2-xs.jpg 640w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-2-sm.jpg 768w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-2-md.jpg 1024w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-2-lg.jpg 1366w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-2-xl.jpg 1600w ,https://gazzar.github.io/gh-pages/media/posts/16/responsive/DecentSamplerFedBells-2-2xl.jpg 1920w"></figure>
 <p>To use this, you need to install the free Decent Sampler player first, then just download the instrument, unzip it somewhere, and double-click the .dspreset or drag and drop it onto the player or plugin in a DAW.</p>
 <p class="align-center">🔔🔔🔔 Downlo<a href="https://gazzar.github.io/gh-pages/media/files/FedBells-DecentSampler_2026-12-22_1.zip" download></a>ad <a href="https://gazzar.github.io/gh-pages/media/files/FedBells-DecentSampler_2026-12-22_1.zip" target="_blank" rel="noopener noreferrer" download>Federation Bells Preset</a> 🔔🔔🔔</p>
 <p>Actually it contains two preset files:</p>
