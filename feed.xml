@@ -3,7 +3,7 @@
     <title>A place for stuff</title>
     <link href="https://gazzar.github.io/gh-pages/feed.xml" rel="self" />
     <link href="https://gazzar.github.io/gh-pages" />
-    <updated>2026-12-22T22:43:15+11:00</updated>
+    <updated>2026-12-22T22:47:51+11:00</updated>
     <author>
         <name>Gary Ruben</name>
     </author>
@@ -42,7 +42,7 @@
 <p>To use this, you need to install the free Decent Sampler player first, then just download the instrument, unzip it somewhere, and double-click the .dspreset or drag and drop it onto the player or plugin in a DAW.</p>
 <p class="align-center">🔔🔔🔔 Downlo<a href="https://gazzar.github.io/gh-pages/media/files/FedBells-DecentSampler_2026-12-22_1.zip" download></a>ad <a href="https://gazzar.github.io/gh-pages/media/files/FedBells-DecentSampler_2026-12-22_1.zip" target="_blank" rel="noopener noreferrer" download>Federation Bells Preset</a> 🔔🔔🔔</p>
 <p>Actually it contains two preset files:</p>
-<p><code>Federation Bells.dspreset</code><br>A preset matching the Kontakt patch [1], intended for composers submitting MIDI 0 files to the City of Melbourne site. This uses source notes C0-D3.</p>
+<p><code>Federation Bells.dspreset</code><br>A preset matching the Kontakt patch, intended for composers submitting MIDI 0 files to the City of Melbourne site. This uses source notes C0-D3.</p>
 <p><code>Federation Bells C2-D5.dspreset</code><br>This is the same as the other preset, but transposed up the keyboard by two octaves to C2-D5. I find this more convenient for my purposes.</p>
             ]]>
         </content>
